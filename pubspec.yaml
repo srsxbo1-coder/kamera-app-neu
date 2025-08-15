@@ -1,0 +1,43 @@
+name: kamera_app_neu
+description: Eine besondere Kamera-App
+publish_to: 'none' # nicht im Pub-Repository veröffentlichen
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Grafik
+  flutter_svg: ^2.0.9
+  cupertino_icons: ^1.0.8
+
+  # Sensoren / Parallax
+  sensors_plus: ^6.1.2
+
+  # JSON Handling
+  shared_preferences: ^2.2.3
+  # Falls wir komplexere Strukturen speichern wollen
+  json_annotation: ^4.9.0
+
+  # Bildbearbeitung (Platzhalter – ersetzen falls wir konkretere Lib nutzen)
+  image: ^4.2.0
+
+dev_dependencies:
+  flutter_test:
+   sdk: flutter
+  build_runner: ^2.4.9
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/bg_stars.png
+    - assets/saturn_body.png
+    - assets/saturn_rings.png
+    - assets/logo_mark.svg
