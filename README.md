@@ -1,16 +1,18 @@
-# kamera_app_neu
+# \# 🐧 Linux / 🍏 macOS (Bash)
 
-A new Flutter project.
+# \# Repository klonen
 
-## Getting Started
+# git clone https://github.com/vale/srsxbo1-coder.git
 
-This project is a starting point for a Flutter application.
+# 
 
-A few resources to get you started if this is your first Flutter project:
+# \# Projektverzeichnis wechseln
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+# cd srsxbo1-coder
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# 
+
+# \# Flutter-Abhängigkeiten installieren
+
+# flutter pub get
+
